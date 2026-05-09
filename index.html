@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C1 Killer Tutor Plan · 10‑Week Curriculum | Cambridge‑Aligned</title>
+    <style>
+        :root {
+            --deep-blue: #0a1628;
+            --navy: #0f1f3d;
+            --royal-blue: #1a3a6b;
+            --steel-blue: #2c5f9e;
+            --sky-blue: #4a90d9;
+            --light-blue: #7ab8f5;
+            --ice-blue: #b8d9f8;
+            --white: #ffffff;
+            --off-white: #f0f5fb;
+            --pale-blue: #e2edf9;
+            --accent-glow: #5ba0f5;
+            --gold: #d4a853;
+            --card-shadow: 0 4px 24px rgba(15, 31, 61, 0.08);
+            --card-hover-shadow: 0 12px 36px rgba(15, 31, 61, 0.14);
+            --text-dark: #0a1628;
+            --text-mid: #1a3a6b;
+            --text-light: #4a6a9a;
+            --section-accent: #1a3a6b;
+            --tag-reading: #1a3a6b;
+            --tag-grammar: #2c5f9e;
+            --tag-vocab: #4a90d9;
+            --tag-test: #5ba0f5;
+            --tag-integration: #7ab8f5;
+            --correct-green: #2ecc71;
+            --warm-bg: #fef9f0;
+            --drill-bg: #f0f5fb;
+            --read-bg: #eef4fa;
+            --test-bg: #f8fafd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', 'Georgia', 'Palatino Linotype', 'Book Antiqua', 'Palatino', serif;
+            background: linear-gradient(155deg, #e9f1fb 0%, #f4f8fd 20%, #ffffff 45%, #eef4fa 70%, #d9e6f3 100%);
+            background-attachment: fixed;
+            color: var(--text-dark);
+            min-height: 100vh;
+            line-height: 1.6;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .bg-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .bg-shape {
+            position: absolute;
+            opacity: 0.045;
+        }
+        .bg-shape.shape1 {
+            top: -90px;
+            right: -50px;
+            width: 480px;
+            height: 480px;
+            background: radial-gradient(circle, #1a3a6b 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .bg-shape.shape2 {
+            bottom: -110px;
+            left: -70px;
+            width: 580px;
+            height: 580px;
+            background: radial-gradient(circle, #2c5f9e 0%, transparent 68%);
+            border-radius: 50%;
+        }
+        .bg-shape.shape3 {
+            top: 50%;
+            left: 50%;
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, #4a90d9 0%, transparent 65%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .bg-shape.shape4 {
+            top: 12%;
+            right: 8%;
+            width: 170px;
+            height: 170px;
+            border: 3px solid rgba(26, 58, 107, 0.09);
+            border-radius: 30% 70% 50% 50% / 40% 50% 60% 60%;
+            transform: rotate(30deg);
+        }
+        .bg-shape.shape5 {
+            bottom: 18%;
+            left: 10%;
+            width: 150px;
+            height: 150px;
+            border: 3px solid rgba(44, 95, 158, 0.09);
+            border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%;
+            transform: rotate(-18deg);
+        }
+        .bg-shape.shape6 {
+            top: 30%;
+            left: 3%;
+            width: 100px;
+            height: 100px;
+            background: rgba(74, 144, 217, 0.04);
+            border-radius: 40% 60% 45% 55% / 55% 40% 60% 45%;
+        }
+
+        .main-container {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 24px 40px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #0a1628 0%, #0f1f3d 30%, #1a3a6b 60%, #0f1f3d 100%);
+            color: var(--white);
+            padding: 28px 36px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 40px rgba(10, 22, 40, 0.30);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -50px;
+            width: 230px;
+            height: 230px;
+            background: radial-gradient(circle, rgba(74, 144, 217, 0.28) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: 25%;
+            width: 280px;
+            height: 180px;
+            background: radial-gradient(ellipse, rgba(122, 184, 245, 0.16) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .header-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .header-left h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            margin: 0;
+            color: #ffffff;
+        }
+        .header-left .subtitle {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.75);
+            letter-spacing: 0.4px;
+            margin-top: 4px;
+        }
+        .header-badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+        .header-badge {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            white-space: nowrap;
+            display: inline-block;
+        }
+        .header-stats {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+        .stat-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(255, 255, 255, 0.18);
+            border-radius: 14px;
+            padding: 14px 20px;
+            text-align: center;
+            backdrop-filter: blur(4px);
+            min-width: 90px;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+        .stat-label {
+            font-size: 0.72rem;
+            color: rgba(255, 255, 255, 0.65);
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+
+        /* Overview Table */
+        .overview-card {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 22px 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+        }
+        .overview-card h2 {
+            color: var(--section-accent);
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            letter-spacing: 0.3px;
+        }
+        .overview-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+        .overview-table th {
+            background: #0f1f3d;
+            color: #fff;
+            padding: 9px 10px;
+            text-align: left;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+        }
+        .overview-table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid #e8eef6;
+            color: var(--text-mid);
+            vertical-align: top;
+        }
+        .overview-table tr:last-child td {
+            border-bottom: none;
+        }
+        .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            margin: 2px 3px;
+        }
+        .tag-reading {
+            background: #e0eaf5;
+            color: #1a3a6b;
+        }
+        .tag-grammar {
+            background: #d8e8f8;
+            color: #2c5f9e;
+        }
+        .tag-vocab {
+            background: #d0e4f6;
+            color: #4a90d9;
+        }
+        .tag-test {
+            background: #e2edf9;
+            color: #5ba0f5;
+        }
+        .tag-integration {
+            background: #e8f0fa;
+            color: #3a7bc8;
+        }
+
+        /* Week Cards */
+        .week-card {
+            background: var(--white);
+            border-radius: 18px;
+            margin-bottom: 18px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        .week-card:hover {
+            box-shadow: var(--card-hover-shadow);
+            border-color: rgba(74, 144, 217, 0.16);
+        }
+        .week-card.milestone {
+            border-left: 5px solid var(--gold);
+        }
+        .week-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 24px;
+            cursor: pointer;
+            user-select: none;
+            transition: background 0.2s ease;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .week-header:hover {
+            background: #fafcfe;
+        }
+        .week-number {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #0f1f3d, #1a3a6b);
+            color: #fff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .week-number.milestone-num {
+            background: linear-gradient(135deg, #1a3a6b, #d4a853);
+        }
+        .week-title-area {
+            flex: 1;
+            min-width: 200px;
+        }
+        .week-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--section-accent);
+            letter-spacing: 0.3px;
+        }
+        .week-subtitle {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            letter-spacing: 0.3px;
+        }
+        .week-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .week-toggle {
+            font-size: 1.2rem;
+            color: #4a6a9a;
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+        .week-card.open .week-toggle {
+            transform: rotate(180deg);
+        }
+        .week-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, padding 0.3s ease;
+            padding: 0 24px;
+        }
+        .week-card.open .week-body {
+            max-height: 800px;
+            padding: 0 24px 22px;
+        }
+        .phase-block {
+            margin-bottom: 12px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border-left: 4px solid #1a3a6b;
+        }
+        .phase-warm {
+            background: #fef9f0;
+            border-left-color: #d4a853;
+        }
+        .phase-drill {
+            background: #f0f5fb;
+            border-left-color: #2c5f9e;
+        }
+        .phase-read {
+            background: #eef4fa;
+            border-left-color: #4a90d9;
+        }
+        .phase-test {
+            background: #f8fafd;
+            border-left-color: #5ba0f5;
+        }
+        .phase-label {
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+        }
+        .phase-warm .phase-label {
+            color: #b8861e;
+        }
+        .phase-drill .phase-label {
+            color: #2c5f9e;
+        }
+        .phase-read .phase-label {
+            color: #4a90d9;
+        }
+        .phase-test .phase-label {
+            color: #5ba0f5;
+        }
+        .phase-content {
+            font-size: 0.9rem;
+            color: #1a2a40;
+            line-height: 1.7;
+        }
+        .homework-block {
+            background: #f8fafd;
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-top: 8px;
+            font-size: 0.85rem;
+            color: #4a6a9a;
+            border: 1px dashed #d8e2f0;
+        }
+        .homework-block strong {
+            color: #1a3a6b;
+        }
+
+        /* Progress Section */
+        .progress-section {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 22px 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+        }
+        .progress-section h2 {
+            color: var(--section-accent);
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+        }
+        .progress-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 14px;
+        }
+        .progress-item {
+            background: #f8fafd;
+            border-radius: 10px;
+            padding: 14px 16px;
+            text-align: center;
+            border: 1px solid #e8eef6;
+        }
+        .progress-item .pi-icon {
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+        .progress-item .pi-label {
+            font-size: 0.78rem;
+            color: #4a6a9a;
+            letter-spacing: 0.3px;
+        }
+        .progress-item .pi-value {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1a3a6b;
+        }
+
+        /* Resources Section */
+        .resources-card {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 22px 28px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+        }
+        .resources-card h2 {
+            color: var(--section-accent);
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+        .resource-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 10px;
+        }
+        .resource-list li {
+            background: #f8fafd;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 1px solid #e8eef6;
+            font-size: 0.88rem;
+            color: #1a3a6b;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .resource-list li::before {
+            content: '📘';
+            flex-shrink: 0;
+        }
+
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            margin-top: 24px;
+            padding: 16px;
+            background: var(--white);
+            border-radius: 14px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+            font-size: 0.9rem;
+            color: #4a6a9a;
+            letter-spacing: 0.3px;
+        }
+        .footer-note strong {
+            color: #1a3a6b;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .header-stats {
+                justify-content: center;
+            }
+            .header-left h1 {
+                font-size: 1.35rem;
+            }
+            .week-card {
+                margin-bottom: 12px;
+            }
+            .week-header {
+                padding: 14px 16px;
+            }
+            .phase-block {
+                padding: 10px 12px;
+            }
+            .progress-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .resource-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f0f5fb;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b8d0e8;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background shapes -->
+    <div class="bg-shapes">
+        <div class="bg-shape shape1"></div>
+        <div class="bg-shape shape2"></div>
+        <div class="bg-shape shape3"></div>
+        <div class="bg-shape shape4"></div>
+        <div class="bg-shape shape5"></div>
+        <div class="bg-shape shape6"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <div class="header-left">
+                    <h1>🎯 C1 Killer Tutor Plan</h1>
+                    <p class="subtitle">10‑Week Curriculum · 1 Session/Week · Balanced Drills & Reading</p>
+                    <div class="header-badges">
+                        <span class="header-badge">📖 Text Structure</span>
+                        <span class="header-badge">🔍 Inference</span>
+                        <span class="header-badge">📚 Vocabulary Expansion</span>
+                    </div>
+                </div>
+                <div class="header-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">10</div>
+                        <div class="stat-label">Weeks</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">90</div>
+                        <div class="stat-label">Min / Session</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Top Priorities</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overview Table -->
+        <div class="overview-card">
+            <h2>📊 Curriculum at a Glance</h2>
+            <table class="overview-table">
+                <thead>
+                    <tr>
+                        <th>Wk</th>
+                        <th>Primary Focus</th>
+                        <th>Grammar / Vocabulary</th>
+                        <th>Reading Skill</th>
+                        <th>Test Strategy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1</strong></td>
+                        <td>Cohesion & Collocations</td>
+                        <td><span class="tag tag-vocab">Collocations</span></td>
+                        <td><span class="tag tag-reading">Discourse markers</span></td>
+                        <td><span class="tag tag-test">Gapped‑paragraph elimination</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>2</strong></td>
+                        <td>Inference & Phrasal Verbs</td>
+                        <td><span class="tag tag-vocab">Phrasal verbs</span></td>
+                        <td><span class="tag tag-reading">Implicit meaning</span></td>
+                        <td><span class="tag tag-test">Distractor analysis</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>3</strong></td>
+                        <td>Text Structure & Conditionals</td>
+                        <td><span class="tag tag-grammar">Mixed conditionals</span></td>
+                        <td><span class="tag tag-reading">Article blueprint</span></td>
+                        <td><span class="tag tag-test">Structure prediction</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>4</strong></td>
+                        <td>Word Choice & Passive</td>
+                        <td><span class="tag tag-vocab">Near‑synonyms</span> <span class="tag tag-grammar">Passive forms</span></td>
+                        <td><span class="tag tag-reading">Academic register</span></td>
+                        <td><span class="tag tag-test">Discrete‑cloze practice</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>5</strong></td>
+                        <td>Relative Clauses & Deep Inference</td>
+                        <td><span class="tag tag-grammar">Relative clauses</span></td>
+                        <td><span class="tag tag-reading">Unstated assumptions</span></td>
+                        <td><span class="tag tag-test">Inference MCQs</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>6</strong></td>
+                        <td>Emphasis & Elimination</td>
+                        <td><span class="tag tag-grammar">Inversion & cleft sentences</span></td>
+                        <td><span class="tag tag-reading">Author emphasis</span></td>
+                        <td><span class="tag tag-test">4‑step elimination</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>7</strong></td>
+                        <td>Noun Phrases & Cohesion</td>
+                        <td><span class="tag tag-grammar">Complex noun phrases</span></td>
+                        <td><span class="tag tag-reading">Reference chains</span></td>
+                        <td><span class="tag tag-test">Gapped‑sentence logic</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>8</strong></td>
+                        <td>Verb Patterns & Modal Perfects</td>
+                        <td><span class="tag tag-grammar">Verb patterns</span> <span class="tag tag-grammar">Modal perfects</span></td>
+                        <td><span class="tag tag-reading">Speculative language</span></td>
+                        <td><span class="tag tag-test">Part 3 cloze focus</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>9</strong></td>
+                        <td>🎯 Full Mock & Self‑Correction</td>
+                        <td><span class="tag tag-integration">Error review</span></td>
+                        <td><span class="tag tag-integration">Timed pressure</span></td>
+                        <td><span class="tag tag-test">Self‑marking & reflection</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>10</strong></td>
+                        <td>🏆 Consolidation & Confidence</td>
+                        <td><span class="tag tag-integration">Grammar surgery</span></td>
+                        <td><span class="tag tag-integration">Rapid‑fire review</span></td>
+                        <td><span class="tag tag-test">Speed elimination</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Progress Monitoring Section -->
+        <div class="progress-section">
+            <h2>📈 Progress Monitoring Checkpoints</h2>
+            <div class="progress-grid">
+                <div class="progress-item">
+                    <div class="pi-icon">📋</div>
+                    <div class="pi-value">Every Session</div>
+                    <div class="pi-label">5‑min diagnostic quiz on previous week's grammar & vocabulary</div>
+                </div>
+                <div class="progress-item">
+                    <div class="pi-icon">📝</div>
+                    <div class="pi-value">Week 5</div>
+                    <div class="pi-label">Mini‑mock (Parts 1 & 3) to gauge improvement</div>
+                </div>
+                <div class="progress-item">
+                    <div class="pi-icon">⏱️</div>
+                    <div class="pi-value">Week 9</div>
+                    <div class="pi-label">Full timed mock with CEFR‑aligned score estimation</div>
+                </div>
+                <div class="progress-item">
+                    <div class="pi-icon">📒</div>
+                    <div class="pi-value">Tutor Log</div>
+                    <div class="pi-label">Shared Google Doc tracking error patterns & breakthroughs</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 1 -->
+        <div class="week-card open" id="week1">
+            <div class="week-header" onclick="toggleWeek('week1')">
+                <div class="week-number">1</div>
+                <div class="week-title-area">
+                    <div class="week-title">Cohesion & Collocations</div>
+                    <div class="week-subtitle">Recognising logical connectors · building natural word partnerships</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-vocab">Collocations</span>
+                    <span class="tag tag-reading">Discourse Markers</span>
+                    <span class="tag tag-test">Gapped Paragraphs</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Quick‑fire collocation quiz: <em>take a risk, launch a campaign, draw a conclusion, make an effort, raise awareness</em>. Student produces original sentences.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Gap‑fills from the Academic Collocations List. Sentence transformation using collocations: <em>He strongly disagreed → He took strong exception to…</em>. Focus on verb‑noun and adjective‑noun partnerships.</div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Analyse a 400‑word academic excerpt (AI ethics, education policy). Highlight all discourse markers (<em>however, therefore, moreover, in contrast</em>) and discuss their function. Re‑order jumbled paragraphs using cohesion signals as clues.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Gapped‑paragraph task (5 gaps, 8 options). Deliberate practice of distractor elimination using cohesion clues – student must justify each choice aloud.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Review collocations from the session. Complete two gapped‑text tasks from Cambridge English Skills Test practice materials, circling all linking words and transitions.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="week-card" id="week2">
+            <div class="week-header" onclick="toggleWeek('week2')">
+                <div class="week-number">2</div>
+                <div class="week-title-area">
+                    <div class="week-title">Inference & Phrasal Verbs</div>
+                    <div class="week-subtitle">Reading between the lines · mastering high‑frequency phrasal verbs</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-vocab">Phrasal Verbs</span>
+                    <span class="tag tag-reading">Inference</span>
+                    <span class="tag tag-test">Distractor Analysis</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Phrasal‑verb crossword: <em>look into, carry out, point out, bring up, set out, account for</em>. Student defines each and uses it in an academic context.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Multiple‑choice sentence completion with advanced phrasal and multi‑word verbs. Transformation drills: formal ↔ phrasal (<em>investigate → look into; propose → put forward</em>) to build register awareness.</div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Close‑read an opinion piece on social media. Underline implicit meanings, sarcasm, and hedging. Ask: "What is the author really saying?" Answer 5 inference‑based multiple‑choice questions, then annotate the textual evidence for each.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Distractor analysis in Part 2 comprehension. Examine why wrong options are plausible and how to spot the trick. Student categorises distractors: "too absolute," "scope too narrow," "contradicted by text."</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Read a short <em>Economist</em> article (400–500 words). Write three inference questions for your tutor to answer. Underline all phrasal verbs in the article.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 3 -->
+        <div class="week-card" id="week3">
+            <div class="week-header" onclick="toggleWeek('week3')">
+                <div class="week-number">3</div>
+                <div class="week-title-area">
+                    <div class="week-title">Text Structure & Mixed Conditionals</div>
+                    <div class="week-subtitle">Decoding article blueprints · hypothetical meaning across time frames</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-grammar">Mixed Conditionals</span>
+                    <span class="tag tag-reading">Text Structure</span>
+                    <span class="tag tag-test">Structure Prediction</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Conditional chain drill: "If I hadn't taken the test, I wouldn't know my weaknesses. If I didn't know them, I wouldn't be able to improve." Student continues the chain.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Gap‑fill with 2nd, 3rd, and mixed conditionals. Sentence rewriting: <em>I didn't study → I failed → If I had studied, I wouldn't have failed.</em> Introduce nuanced patterns: <em>But for…, If it hadn't been for…, Supposing…</em></div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Map the organisational structure of a 600‑word argumentative text (problem‑solution, claim‑counterclaim, cause‑effect). Create a visual outline: thesis, supporting points, counterarguments, conclusion. Discuss how structure guides comprehension.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Gapped‑paragraph task using structure mapping. Student must predict what each missing paragraph must contain (topic, function, tone) before looking at options – then match.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Two mixed‑conditional exercise sheets. Outline the structure of a provided text (thesis → argument → counterargument → conclusion). Write 5 original mixed‑conditional sentences about personal experiences.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 4 -->
+        <div class="week-card" id="week4">
+            <div class="week-header" onclick="toggleWeek('week4')">
+                <div class="week-number">4</div>
+                <div class="week-title-area">
+                    <div class="week-title">Nuanced Word Choice & Passive Forms</div>
+                    <div class="week-subtitle">Distinguishing near‑synonyms · mastering passive in academic registers</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-vocab">Near‑synonyms</span>
+                    <span class="tag tag-grammar">Passive Forms</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Odd‑one‑out vocabulary exercise: <em>esoteric, arcane, obscure, ubiquitous</em>. Student identifies the outlier and explains why. Three rounds with increasingly subtle distinctions.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Cloze sentences with subtle word‑choice distinctions: <em>tentative vs. provisional vs. conditional; assume vs. presume vs. infer.</em> Passive transformations – convert active ↔ passive, discussing when/why passive is preferable in academic prose.</div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Analyse a research summary or journal abstract. Identify all passive constructions; discuss their rhetorical effect (impersonality, focus on results, hedging). Replace clumsy passives with active alternatives where stylistically appropriate.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Discrete‑cloze practice from Part 3 style, emphasising word‑choice items. Student times each question (max 45 seconds), then reviews reasoning for any hesitation.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Create a personal glossary of 10 frequently confused word pairs (<em>assume/presume, imply/infer, sensible/sensitive</em>). Write original example sentences for each. Complete passive‑voice transformation worksheet.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 5 -->
+        <div class="week-card" id="week5">
+            <div class="week-header" onclick="toggleWeek('week5')">
+                <div class="week-number">5</div>
+                <div class="week-title-area">
+                    <div class="week-title">Relative Clauses & Deep Inference</div>
+                    <div class="week-subtitle">Precision with clause types · advanced inference with implications</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-grammar">Relative Clauses</span>
+                    <span class="tag tag-reading">Deep Inference</span>
+                    <span class="tag tag-test">Inference MCQs</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Sentence‑combining race: Merge two simple sentences using defining and non‑defining relative clauses. E.g., <em>The researcher won a prize. She discovered the gene. → The researcher who discovered the gene won a prize.</em></div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Exercises on contact clauses, prepositions + relative pronouns (<em>the company for which he works, the principles upon which it is based</em>). Error correction in complex relative clause structures. Distinguish defining vs. non‑defining with punctuation.</div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Use a literary‑style essay or philosophical text. Focus on inferring the author's unstated assumptions. Pair discussion: "What must the writer believe for this argument to hold? What worldview is implicit?"</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Part 2 multiple‑choice: "What can be inferred?" questions with extremely close distractors. Student must articulate the precise textual warrant for the correct answer and explain why each distractor fails.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Write a short paragraph about a societal issue, using at least 3 different relative clause structures. Complete a mini‑mock covering Parts 1 & 3 (to be reviewed next session).
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 6 -->
+        <div class="week-card" id="week6">
+            <div class="week-header" onclick="toggleWeek('week6')">
+                <div class="week-number">6</div>
+                <div class="week-title-area">
+                    <div class="week-title">Emphatic Structures & Elimination Mastery</div>
+                    <div class="week-subtitle">Inversion and cleft sentences · aggressive distractor elimination</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-grammar">Inversion</span>
+                    <span class="tag tag-grammar">Cleft Sentences</span>
+                    <span class="tag tag-test">4‑Step Elimination</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">"Not only…" chain drill. Student transforms neutral statements into emphatic forms: <em>She is talented. → Not only is she talented, but she is also remarkably dedicated.</em></div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Inversion after negative adverbials: <em>hardly, scarcely, no sooner, not until, only when.</em> Cleft sentences: <em>It was… that…; What… is…; All… is…</em> Combine both: <em>Not until we understand the bias can we fix the algorithm.</em></div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Scan a cognitively‑dense passage (e.g., cognitive biases). Identify where the author uses emphasis and why. Rewrite bland sentences from the text using inversion and cleft structures for greater impact.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Systematic 4‑step distractor elimination process: (1) Cover options, (2) Predict answer from text, (3) Uncover options, (4) Eliminate contradictions and scope errors. Apply to Parts 1, 2, and 4.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> 10 sentences to transform using inversion and cleft sentences. Complete a gapped‑sentence task (Part 4 style), applying the 4‑step elimination process and writing justifications.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 7 -->
+        <div class="week-card" id="week7">
+            <div class="week-header" onclick="toggleWeek('week7')">
+                <div class="week-number">7</div>
+                <div class="week-title-area">
+                    <div class="week-title">Complex Noun Phrases & Grammatical Cohesion</div>
+                    <div class="week-subtitle">Nominalisation · reference, substitution, ellipsis for seamless texts</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-grammar">Noun Phrases</span>
+                    <span class="tag tag-reading">Cohesion Devices</span>
+                    <span class="tag tag-test">Gapped Sentences</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Nominalisation race: Turn verb‑heavy sentences into noun‑phrase‑heavy academic style. <em>People consume more energy → The increase in energy consumption…</em></div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Noun phrase expansion: <em>the surprisingly rapid decline of traditional print media.</em> Exercises on cohesive devices: <em>this/these + summary noun, such + noun, one/ones, do so.</em></div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Deconstruct a paragraph, mapping every cohesive device. Trace the reference chain from pronoun to antecedent. Restore missing references in a gapped‑sentence task using cohesion logic.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Part 4 gapped‑sentences: Use reference words (<em>this, that, such, these</em>) as anchors to find the correct sentence. Student practices identifying what each reference word points to before choosing.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Annotate a dense academic paragraph (provided) for all cohesive devices. Write a short academic paragraph using at least 5 different cohesion strategies.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 8 -->
+        <div class="week-card" id="week8">
+            <div class="week-header" onclick="toggleWeek('week8')">
+                <div class="week-number">8</div>
+                <div class="week-title-area">
+                    <div class="week-title">Verb Patterns & Modal Perfects</div>
+                    <div class="week-subtitle">Gerund vs. infinitive · expressing degrees of certainty about the past</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-grammar">Verb Patterns</span>
+                    <span class="tag tag-grammar">Modal Perfects</span>
+                    <span class="tag tag-test">Part 3 Cloze</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Verb pattern sorting race: <em>suggest doing / recommend that someone do / advise someone to do / avoid doing / consider doing.</em> Student categorises verbs by the pattern they take.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Drills · 25 min</div>
+                    <div class="phase-content">Gap‑fill with verb patterns: <em>remember + to‑infinitive vs. ‑ing; regret + to‑infinitive vs. ‑ing.</em> Modal perfects: <em>should have done, might have been, could have gone, must have known.</em> Distinguish <em>needn't have</em> vs. <em>didn't need to.</em></div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📖 Reading Integration · 35 min</div>
+                    <div class="phase-content">Find modal perfects in a historical analysis text. Discuss why the author speculates this way and what effect it has on the reader. Write speculative endings to a news story using at least 5 different modal perfects.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🎯 Test Strategy · 15 min</div>
+                    <div class="phase-content">Full Part 3 cloze simulation focusing specifically on verb‑pattern and modal items. Timed: 45 seconds per question. Immediate feedback and error pattern identification.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> 15‑sentence transformation exercise on verb patterns and modal perfects. Review all verb‑pattern notes from the session. Prepare questions about any remaining confusion.
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 9 (Milestone) -->
+        <div class="week-card milestone" id="week9">
+            <div class="week-header" onclick="toggleWeek('week9')">
+                <div class="week-number milestone-num">9</div>
+                <div class="week-title-area">
+                    <div class="week-title">🎯 Full Mock Exam & Self‑Correction</div>
+                    <div class="week-subtitle">Pressure‑test week · timed conditions · error categorisation</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-integration">Full Mock</span>
+                    <span class="tag tag-test">Self‑Marking</span>
+                    <span class="tag tag-reading">Error Analysis</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 5 min</div>
+                    <div class="phase-content">Breathing and focus technique. Quick mindset coaching: "You've prepared for this. Trust the strategies."</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">⏱️ Timed Mock · 50 min</div>
+                    <div class="phase-content">Complete a fresh C1‑level reading paper (Parts 1–4, 60 questions) under strict exam conditions. No dictionary, no pauses, real timer pressure. Tutor observes but does not intervene.</div>
+                </div>
+                <div class="phase-block phase-read">
+                    <div class="phase-label">📊 Post‑Mock Analysis · 25 min</div>
+                    <div class="phase-content">Student self‑marks and categorises every error: vocabulary gap, mis‑inference, distractor trap, time pressure, carelessness. Tutor guides reflection: "What pattern do you see? Which strategy failed, and why?"</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Targeted Drill · 10 min</div>
+                    <div class="phase-content">Two quick exercises tailored to the specific errors just identified. If vocabulary was the issue: rapid word‑choice drill. If inference: two challenging inference questions with extended discussion.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Homework:</strong> Redo all incorrect items untimed, writing a short justification for each correct answer. Reflect in your learning journal: "What will I do differently next time?"
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 10 (Milestone) -->
+        <div class="week-card milestone" id="week10">
+            <div class="week-header" onclick="toggleWeek('week10')">
+                <div class="week-number milestone-num">10</div>
+                <div class="week-title-area">
+                    <div class="week-title">🏆 Consolidation & Confidence Builder</div>
+                    <div class="week-subtitle">Smoothing rough edges · champion mindset · final challenge</div>
+                </div>
+                <div class="week-tags">
+                    <span class="tag tag-integration">Grammar Surgery</span>
+                    <span class="tag tag-vocab">Rapid Review</span>
+                    <span class="tag tag-test">Speed Elimination</span>
+                </div>
+                <span class="week-toggle">▼</span>
+            </div>
+            <div class="week-body">
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🧠 Warm‑up · 10 min</div>
+                    <div class="phase-content">Rapid‑fire vocabulary quiz covering the top 50 words from weeks 1–8. Student defines, gives a synonym, and uses in a sentence within 30 seconds per word.</div>
+                </div>
+                <div class="phase-block phase-drill">
+                    <div class="phase-label">🔧 Core Review · 40 min</div>
+                    <div class="phase-content"><strong>Grammar Surgery:</strong> Student corrects a deliberately error‑ridden paragraph using all structures learned (conditionals, passives, inversions, relative clauses, noun phrases). <strong>Reading Strategy Drill:</strong> Tutor presents a mixed set of distractors; student has 30 seconds per question to verbalise elimination reasons.</div>
+                </div>
+                <div class="phase-block phase-test">
+                    <div class="phase-label">🏅 Final Challenge · 25 min</div>
+                    <div class="phase-content">A shortened, high‑stakes reading passage with 8 inferential questions. Student tackles it independently; tutor debriefs each answer. Celebrate progress and pinpoint any remaining micro‑gaps.</div>
+                </div>
+                <div class="phase-block phase-warm">
+                    <div class="phase-label">🎉 Wrap‑up · 15 min</div>
+                    <div class="phase-content">Recap the Top 3 Priority victories: <strong>Text Structure → Inference → Vocabulary Expansion.</strong> Set a pre‑exam routine. Tutor leaves student with a personalised "confidence card" – 5 key reminders for exam day.</div>
+                </div>
+                <div class="homework-block">
+                    <strong>📋 Pre‑Exam Routine:</strong> Light review of personal glossary and error log. One short, confidence‑building reading passage (not timed). Early night. Trust the preparation.
+                </div>
+            </div>
+        </div>
+
+        <!-- Resources Section -->
+        <div class="resources-card">
+            <h2>📚 Essential Resources for This Plan</h2>
+            <ul class="resource-list">
+                <li><strong>Cambridge English Skills Test</strong><br>Official sample papers (Parts 1–4)</li>
+                <li><strong>Vocabulary for IELTS Advanced</strong><br>Cambridge · Word choice & collocations</li>
+                <li><strong>Advanced Grammar in Use</strong><br>Hewings · All listed structures</li>
+                <li><strong>The Economist / Scientific American</strong><br>Real‑world reading for inference practice</li>
+                <li><strong>Quizlet Sets</strong><br>Phrasal verbs, collocations, nuance distinctions</li>
+                <li><strong>Shared Google Doc</strong><br>Tutor–student log for error tracking</li>
+            </ul>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-note">
+            <p>This plan respects your preferred <strong>1‑session‑per‑week</strong> rhythm but demands disciplined independent work between sessions.</p>
+            <p style="margin-top:6px;">Stick to it, and you'll walk into that university admission test with the reading precision, lexical range, and grammatical control of a <strong>confident C1 scholar</strong>. 🎓</p>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleWeek(weekId) {
+            const card = document.getElementById(weekId);
+            card.classList.toggle('open');
+        }
+
+        // Open Week 1 by default and scroll to it
+        document.addEventListener('DOMContentLoaded', function() {
+            const week1 = document.getElementById('week1');
+            if (week1) {
+                week1.classList.add('open');
+            }
+            // Optionally collapse others on load
+            const allWeeks = document.querySelectorAll('.week-card');
+            allWeeks.forEach(card => {
+                if (card.id !== 'week1') {
+                    card.classList.remove('open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
